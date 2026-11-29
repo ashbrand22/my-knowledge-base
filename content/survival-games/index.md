@@ -1,10 +1,11 @@
 ---
 title: Survival Games
 ---
+
 ## The Isle
 
-![[the-isle.png.png]]
+![The Isle gameplay](../assets/the-isle.png)
 
 ## Survival Games Research
 
-![[survival-games-research.pdf.pdf]]
+[Open the Survival Games Research PDF](../assets/survival-games-research.pdf)
