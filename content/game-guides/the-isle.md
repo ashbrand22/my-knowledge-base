@@ -36,7 +36,7 @@ Before exploring too far, spend time learning how your dinosaur moves, runs, att
 
 New players should avoid unnecessary fights and pay attention to their surroundings. Listening for footsteps, watching for movement, and staying aware of nearby players can help prevent unexpected encounters.
 
-I also recommend reading [[Survival Basics]] before attempting to explore dangerous areas.
+I also recommend reading [Survival Basics](./survival-basics.md) before attempting to explore dangerous areas.
 
 > Surviving is not always about being the strongest dinosaur. Sometimes knowing when to hide or run is the better decision.
 

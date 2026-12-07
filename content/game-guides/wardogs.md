@@ -35,7 +35,7 @@ A common mistake in multiplayer combat games is rushing into fights without thin
 
 Understanding the environment is just as important as knowing how to use your weapons. Cover, sightlines, and escape routes can all influence the outcome of a fight.
 
-For additional advice that applies to different types of games, visit [[Survival Basics]].
+For additional advice that applies to different types of games, visit [Survival Basics](./survival-basics.md).
 
 > Having good equipment helps, but knowing how and when to use it is what makes the difference.
 
