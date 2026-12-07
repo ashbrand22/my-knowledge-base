@@ -1,3 +1,7 @@
+---
+title: Beginner Mistakes
+date: 2026-12-07
+---
 # Beginner Mistakes in Survival Games
 
 ## Introduction

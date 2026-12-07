@@ -1,3 +1,7 @@
+---
+title: Project Zomboid
+date: 2026-12-07
+---
 # Project Zomboid: Beginner's Guide
 
 ## Introduction

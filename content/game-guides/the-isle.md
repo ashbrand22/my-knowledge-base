@@ -1,3 +1,7 @@
+---
+title: The Isle
+date: 2026-12-07
+---
 # The Isle: Beginner's Guide
 
 ## Introduction

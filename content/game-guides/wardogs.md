@@ -1,3 +1,7 @@
+---
+title: Wardogs
+date: 2026-12-07
+---
 # Wardogs: Beginner's Guide
 
 ## Introduction

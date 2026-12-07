@@ -1,3 +1,7 @@
+---
+title: Survival Basics
+date: 2026-12-07
+---
 # Survival Basics: Tips for Staying Alive in Survival Games
 
 ## Introduction
