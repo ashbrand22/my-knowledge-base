@@ -13,24 +13,19 @@ Welcome to the Troubleshooting section! This section covers common problems play
 
 Learn about common performance issues, including low frame rates, stuttering, long loading times, and possible causes.
 
-[[troubleshooting/common-pc-gaming-performance-problems|Read Common PC Gaming Performance Problems]]
+[Read Common PC Gaming Performance Problems](./common-pc-gaming-performance-problems.md)
 
 ### Troubleshooting Game Crashes and Freezes
 
 Explore possible reasons games crash or freeze and learn some basic troubleshooting steps to help identify the problem.
 
-[[troubleshooting/game-crashes-and-freezes|Read Troubleshooting Game Crashes and Freezes]]
+[Read Troubleshooting Game Crashes and Freezes](./game-crashes-and-freezes.md)
 
 ## Related Categories
 
-- [[game-guides/index|Game Guides]]
-    
-- [[game-mechanics/index|Game Mechanics]]
-    
-- [[game-updates/index|Game Updates]]
-    
-- [[multiplayer/index|Multiplayer Gaming]]
-    
-- [[survival-games/index|Survival Games]]
-    
-- [[tips-and-tricks/index|Tips and Tricks]]
+- [Game Guides](../game-guides/index.md)
+- [Game Mechanics](../game-mechanics/index.md)
+- [Game Updates](../game-updates/index.md)
+- [Multiplayer Gaming](../multiplayer/index.md)
+- [Survival Games](../survival-games/index.md)
+- [Tips and Tricks](../tips-and-tricks/index.md)
