@@ -13,30 +13,30 @@ Welcome to the Tips and Tricks section! This section contains helpful advice for
 
 Learn some helpful strategies for getting started in survival games, managing basic needs, and staying alive during the early stages of gameplay.
 
-[[tips-and-tricks/beginner-survival-tips|Read Beginner Survival Tips]]
+[Read Beginner Survival Tips](./beginner-survival-tips.md)
 
 ### Managing Inventory and Supplies
 
 Explore ways to organize inventory, prioritize important resources, and avoid carrying unnecessary items.
 
-[[tips-and-tricks/managing-inventory-and-supplies|Read Managing Inventory and Supplies]]
+[Read Managing Inventory and Supplies](./managing-inventory-and-supplies.md)
 
 ### How to Avoid Common Survival Mistakes
 
 Learn about common mistakes players make in survival games and how better preparation can help prevent them.
 
-[[tips-and-tricks/how-to-avoid-common-survival-mistakes|Read How to Avoid Common Survival Mistakes]]
+[Read How to Avoid Common Survival Mistakes](./how-to-avoid-common-survival-mistakes.md)
 
 ## Related Categories
 
-- [[game-guides/index|Game Guides]]
+- [Game Guides](../game-guides/index.md)
     
-- [[game-mechanics/index|Game Mechanics]]
+- [Game Mechanics](../game-mechanics/index.md)
     
-- [[game-updates/index|Game Updates]]
+- [Game Updates](../game-updates/index.md)
     
-- [[multiplayer/index|Multiplayer Gaming]]
+- [Multiplayer Gaming](../multiplayer/index.md)
     
-- [[survival-games/index|Survival Games]]
+- [Survival Games](../survival-games/index.md)
     
-- [[troubleshooting/index|Troubleshooting]]
+- [Troubleshooting](../troubleshooting/index.md)
