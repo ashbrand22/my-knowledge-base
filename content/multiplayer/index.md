@@ -13,24 +13,24 @@ Welcome to the Multiplayer Gaming section! This section explores the different w
 
 Learn about the differences between cooperative and competitive gaming, including what makes each style enjoyable and challenging.
 
-[[multiplayer/cooperative-vs-competitive-gameplay|Read Cooperative vs. Competitive Gameplay]]
+[Read Cooperative vs. Competitive Gameplay](./cooperative-vs-competitive-gameplay.md)
 
 ### Teamwork and Communication in Multiplayer Games
 
 Explore why communication, teamwork, and understanding different player roles are important in multiplayer games.
 
-[[multiplayer/teamwork-and-communication|Read Teamwork and Communication in Multiplayer Games]]
+[Read Teamwork and Communication in Multiplayer Games](./teamwork-and-communication.md)
 
 ## Related Categories
 
-- [[game-guides/index|Game Guides]]
+- [Game Guides](../game-guides/index.md)
     
-- [[game-mechanics/index|Game Mechanics]]
+- [Game Mechanics](../game-mechanics/index.md)
     
-- [[game-updates/index|Game Updates]]
+- [Game Updates](../game-updates/index.md)
     
-- [[survival-games/index|Survival Games]]
+- [Survival Games](../survival-games/index.md)
     
-- [[tips-and-tricks/index|Tips and Tricks]]
+- [Tips and Tricks](../tips-and-tricks/index.md)
     
-- [[troubleshooting/index|Troubleshooting]]
+- [Troubleshooting](../troubleshooting/index.md)
